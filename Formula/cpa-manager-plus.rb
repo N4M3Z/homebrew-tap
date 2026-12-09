@@ -19,11 +19,11 @@ class CpaManagerPlus < Formula
   # top-level url with an on_intel override fails brew audit, which reads
   # the override as a second stable url.
   if Hardware::CPU.intel?
-    url "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.10/cpa-manager-plus_v1.14.10_darwin_amd64.tar.gz"
-    sha256 "4a10f1c0ea015072e2af0e09fdd67a7f5ce1d801c27741d7aead92fec240b009"
+    url "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.12/cpa-manager-plus_v1.14.12_darwin_amd64.tar.gz"
+    sha256 "ff32e5bd8bc66a9e7eb44c8d4e55552d5c9da9d161c525f32915c1e0607202a3"
   else
-    url "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.10/cpa-manager-plus_v1.14.10_darwin_arm64.tar.gz"
-    sha256 "3a8df00dc1ffad46438e932536c6dab32aa547dba39d9ae50dd63ddec4fe4872"
+    url "https://github.com/seakee/CPA-Manager-Plus/releases/download/v1.14.12/cpa-manager-plus_v1.14.12_darwin_arm64.tar.gz"
+    sha256 "20618a551938e2d7935d33b869608b02c93a300badbb004cd2c2f72f2996d0b6"
   end
 
   depends_on :macos
