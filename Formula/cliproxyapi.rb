@@ -21,11 +21,11 @@ class Cliproxyapi < Formula
   # with an on_intel override fails brew audit, which reads the override as
   # a second stable url.
   if Hardware::CPU.intel?
-    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.23/CLIProxyAPI_8.1.23_darwin_amd64.tar.gz"
-    sha256 "9dfebec66113bc611c247cf805aef5d5c62194475e16c016c83cf25cc2a17d2f"
+    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_darwin_amd64.tar.gz"
+    sha256 "53ee6c815cd6795a9a2e7e9ed1259e711362629a406cfb7e7fc05bd2fd8aacf8"
   else
-    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.23/CLIProxyAPI_8.1.23_darwin_aarch64.tar.gz"
-    sha256 "f519c572bfaa06244e9ce9c2146255e6b628bd5f034138d8c983b2eb4b610619"
+    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.27/CLIProxyAPI_8.1.27_darwin_aarch64.tar.gz"
+    sha256 "04b2f0fba8ee619fb6b4cd23322c590f2396328282697a599d7a55eb3b21874d"
   end
 
   depends_on :macos
