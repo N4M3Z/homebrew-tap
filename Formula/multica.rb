@@ -25,11 +25,11 @@ class Multica < Formula
   # install. A top-level url with an on_intel override fails brew audit,
   # which reads the override as a second stable url.
   if Hardware::CPU.intel?
-    url "https://github.com/multica-ai/multica/releases/download/v0.17.1/multica-cli-0.17.1-darwin-amd64.tar.gz"
-    sha256 "69bd9c79f1f9801797f9fc1a98533e7f704b05085b2a582a10ea40ed587727d4"
+    url "https://github.com/multica-ai/multica/releases/download/v0.17.2/multica-cli-0.17.2-darwin-amd64.tar.gz"
+    sha256 "0ad1bdbe278477db1235a053d7fb0b257c3ed186ff00c0c9f522ca1272f4c240"
   else
-    url "https://github.com/multica-ai/multica/releases/download/v0.17.1/multica-cli-0.17.1-darwin-arm64.tar.gz"
-    sha256 "e854b70ec9289690e8af5aaec95e60c16093b74eea6ace98f8790d015f8fb91b"
+    url "https://github.com/multica-ai/multica/releases/download/v0.17.2/multica-cli-0.17.2-darwin-arm64.tar.gz"
+    sha256 "0d429cea702b0847bfe5b17785ca014254053759c70f2d97567ed9a9e3f2494a"
   end
 
   depends_on :macos
